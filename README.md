@@ -10,7 +10,7 @@ We ask two open-weight models, Qwen2.5-7B-Instruct and Llama-3.1-8B-Instruct, to
 | `Dc` (D^c) | every gold evidence span rewritten to imply the opposite label | the opposite label |
 | `Dr` (D^r) | every gold evidence span deleted | NotMentioned, no quote |
 
-The final report is in `report/` (add the PDF here).
+The final report is in `report/`.
 
 ## Headline results
 
@@ -82,7 +82,7 @@ Models and settings: main runs use greedy decoding, 28,000 input tokens, 512 out
 
 - **D^c.** The rewrites were drafted by a rule-based modal flip or by the 14B model, then reviewed by a human who chose `pass`, `revise` (with replacement text) or `discard`. Each draft was reviewed by one author, except 20 shared pairs that both authors judged. 78 passed, 43 were revised and 59 discarded of 180.
 - **D^r.** The deletions were confirmed by the 14B verifier (it must answer NotMentioned on the reduced contract) and a repeated-text check. This is verifier-based. A random 25% sample (24 items) was checked by hand for whether the removed text supports the hypothesis (`review/review_dr_spotcheck_removed_text.xlsx`); that check does not test for support elsewhere in the contract.
-- **Agreement on the shared 20 D^c pairs.** `review/review_dc_aryan_firstpass_shared20.csv` holds Aryan's first-pass verdicts, `review_dc_aryan_done.csv` the final ones, and `review_dc_biraj_independent_sheet.csv` Biraj's independent sheet (one shared verdict is still missing). `review_dc_biraj_done.csv` contains the same shared verdicts as Aryan's final sheet and is not an independent judgment. The report gives the kappa values and how they were computed.
+- **Agreement on the shared 20 D^c pairs.** `review/review_dc_aryan_firstpass_shared20.csv` holds Aryan's first-pass verdicts, `review_dc_aryan_done.csv` the final ones, and `review_dc_biraj_independent_sheet.csv` Biraj's independent sheet. `review_dc_biraj_done.csv` contains the same shared verdicts as Aryan's final sheet and is not an independent judgment. The report gives the kappa values and how they were computed.
 
 ## Known issues and caveats
 
