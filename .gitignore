@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.bak
+data/
+build/*
+!build/sample.jsonl
+.env

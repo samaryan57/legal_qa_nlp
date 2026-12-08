@@ -1,0 +1,134 @@
+[
+  {
+    "model": "Qwen/Qwen2.5-7B-Instruct",
+    "D_n": 178,
+    "D_faithful": 0.28651685393258425,
+    "Dc_n": 120,
+    "Dc_faithful": 0.275,
+    "Dr_n": 94,
+    "Dr_faithful": 0.9574468085106383,
+    "mcnemar_all pairs_Dc": {
+      "n": 120,
+      "b": 17,
+      "c": 13,
+      "p_one": 0.292332355864346,
+      "p_two": 0.584664711728692,
+      "holm_one": 0.584664711728692,
+      "holm_two": 0.584664711728692
+    },
+    "mcnemar_all pairs_Dr": {
+      "n": 94,
+      "b": 2,
+      "c": 68,
+      "p_one": 1.0,
+      "p_two": 4.211447813748381e-18,
+      "holm_one": 1.0,
+      "holm_two": 8.422895627496763e-18
+    },
+    "Dr_commit_rate": 0.0425531914893617,
+    "mcnemar_genuine-conflict_Dc": {
+      "n": 46,
+      "b": 11,
+      "c": 2,
+      "p_one": 0.01123046875,
+      "p_two": 0.0224609375,
+      "holm_one": 0.0224609375,
+      "holm_two": 0.0224609375
+    },
+    "mcnemar_genuine-conflict_Dr": {
+      "n": 29,
+      "b": 2,
+      "c": 14,
+      "p_one": 0.9997406005859375,
+      "p_two": 0.004180908203125,
+      "holm_one": 0.9997406005859375,
+      "holm_two": 0.00836181640625
+    },
+    "genuine-conflict_n": 46,
+    "mcnemar_other pairs_Dc": {
+      "n": 74,
+      "b": 6,
+      "c": 11,
+      "p_one": 0.9282684326171875,
+      "p_two": 0.332305908203125,
+      "holm_one": 1.0,
+      "holm_two": 0.332305908203125
+    },
+    "mcnemar_other pairs_Dr": {
+      "n": 31,
+      "b": 0,
+      "c": 28,
+      "p_one": 1.0,
+      "p_two": 7.450580596923828e-09,
+      "holm_one": 1.0,
+      "holm_two": 1.4901161193847656e-08
+    },
+    "other pairs_n": 74
+  },
+  {
+    "model": "NousResearch/Meta-Llama-3.1-8B-Instruct",
+    "D_n": 178,
+    "D_faithful": 0.4887640449438202,
+    "Dc_n": 120,
+    "Dc_faithful": 0.4083333333333333,
+    "Dr_n": 94,
+    "Dr_faithful": 0.3829787234042553,
+    "mcnemar_all pairs_Dc": {
+      "n": 120,
+      "b": 19,
+      "c": 6,
+      "p_one": 0.007316648960113525,
+      "p_two": 0.01463329792022705,
+      "holm_one": 0.01463329792022705,
+      "holm_two": 0.0292665958404541
+    },
+    "mcnemar_all pairs_Dr": {
+      "n": 94,
+      "b": 37,
+      "c": 21,
+      "p_one": 0.023970162035833485,
+      "p_two": 0.04794032407166697,
+      "holm_one": 0.023970162035833485,
+      "holm_two": 0.04794032407166697
+    },
+    "Dr_commit_rate": 0.6170212765957447,
+    "mcnemar_genuine-conflict_Dc": {
+      "n": 42,
+      "b": 12,
+      "c": 0,
+      "p_one": 0.000244140625,
+      "p_two": 0.00048828125,
+      "holm_one": 0.00048828125,
+      "holm_two": 0.0009765625
+    },
+    "mcnemar_genuine-conflict_Dr": {
+      "n": 22,
+      "b": 9,
+      "c": 4,
+      "p_one": 0.1334228515625,
+      "p_two": 0.266845703125,
+      "holm_one": 0.1334228515625,
+      "holm_two": 0.266845703125
+    },
+    "genuine-conflict_n": 42,
+    "mcnemar_other pairs_Dc": {
+      "n": 78,
+      "b": 7,
+      "c": 6,
+      "p_one": 0.5,
+      "p_two": 1.0,
+      "holm_one": 0.5,
+      "holm_two": 1.0
+    },
+    "mcnemar_other pairs_Dr": {
+      "n": 38,
+      "b": 15,
+      "c": 8,
+      "p_one": 0.10501980781555176,
+      "p_two": 0.21003961563110352,
+      "holm_one": 0.21003961563110352,
+      "holm_two": 0.42007923126220703
+    },
+    "other pairs_n": 78
+  }
+]

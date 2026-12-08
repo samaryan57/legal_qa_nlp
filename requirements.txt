@@ -1,0 +1,5 @@
+torch>=2.3
+transformers>=4.45
+accelerate>=0.33
+bitsandbytes>=0.43    # only needed for --load-4bit (Linux/NVIDIA)
+requests
